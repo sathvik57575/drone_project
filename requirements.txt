@@ -1,0 +1,14 @@
+# Core dependencies
+numpy>=1.24.0
+opencv-python>=4.8.0
+pytest>=7.4.0
+
+# Deep learning and detection
+ultralytics>=8.0.0        # YOLOv8 — swap MockYOLODetector with real model if we wanna plug in a real drone detection model. For now we're just sticking to simulations as per Prof Asrarul Haque's instructions
+
+# Visualization
+matplotlib>=3.7.0
+
+# Utilities
+scipy>=1.11.0             # this is optional used alternative Kalman implementations, I removed it
+tqdm>=4.65.0              # Progress bars for batch processing, but we didn't use it as it became too complex bruh
